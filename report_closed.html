@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day Closed</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>School Attendance System</h1>
+</header>
+
+<div class="container" style="grid-template-columns:1fr;">
+    <div class="card" style="text-align:center;">
+        <h3 style="color:#7a0026;">Attendance Closed</h3>
+        <p>
+            Attendance and payments for
+            <strong>{{ date }}</strong>
+            have been closed.
+        </p>
+        <p>Please return tomorrow.</p>
+
+        <a href="/logout">
+            <button>Logout</button>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
